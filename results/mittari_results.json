@@ -1,0 +1,29 @@
+{
+ "G1_global_U1": {
+  "max_divergence": 1.5779733075760305e-10,
+  "passed": false
+ },
+ "G2_local_no_connection": {
+  "energy_base": 1608.697,
+  "energy_shifted": 1561.147,
+  "changed": true,
+  "reading": "bare Clockfield is GLOBAL U(1), has no dynamical connection"
+ },
+ "G3_peierls_gauge_inv": {
+  "max_eig_diff": 4.440892098500626e-14,
+  "passed": true
+ },
+ "G4_wilson_loops": {
+  "n_triangles": 1472,
+  "cycle_mean_abs_flux": 1.3801,
+  "gradient_mean_abs_flux": 0.0,
+  "gradient_is_zero": true
+ },
+ "verdict": {
+  "global_U1": false,
+  "not_local_gauge_bare": true,
+  "peierls_gauge_invariant": true,
+  "loop_flux_only_from_cycles": true,
+  "HONEST_HEADLINE": "Clockfield is a GLOBAL-U(1) matter theory (Kuramoto bilinear) that admits a U(1) lattice gauge CONNECTION via Peierls substitution; the gauge-invariant Wilson-loop flux is what lifts it GOE->GUE. It is NOT shown to be a LOCAL gauge theory with a dynamical self-generated connection -- that is the open question, not the result."
+ }
+}
